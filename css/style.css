@@ -1,0 +1,33 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Segoe UI', monospace;
+}
+
+#game-canvas {
+  display: block;
+  cursor: crosshair;
+}
+
+#name-input {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.8);
+  border: 2px solid #fff;
+  color: #fff;
+  font-size: 18px;
+  padding: 8px 16px;
+  text-align: center;
+  outline: none;
+  border-radius: 6px;
+  display: none;
+  z-index: 10;
+  width: 260px;
+}
